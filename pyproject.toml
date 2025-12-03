@@ -1,0 +1,12 @@
+[project]
+name = "islamic-inheritance-pdf-report-generator-mcp-server"
+version = "0.1.0"
+description = "Add your description here"
+readme = "inheritance_distribution.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastmcp>=2.13.2",
+    "httpx>=0.28.1",
+    "reportlab>=4.4.5",
+    "uvicorn>=0.38.0",
+]
